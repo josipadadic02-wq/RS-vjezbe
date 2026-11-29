@@ -54,6 +54,5 @@ async def main():
 
 asyncio.run(main())
 
-# Klijent salje ukupno tri zahtjeva.
-# Izmedu pokusaja ceka dva puta: 0.5 i 1 sekundu.
+# Ukupno tri pokusaja, uz cekanje od 0.5 i 1 sekunde.
 # Nakon treceg neuspjeha nema dodatnog cekanja.

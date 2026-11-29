@@ -39,7 +39,5 @@ async def main():
 
 asyncio.run(main())
 
-# Kod konkurentnog izvrsavanja odgovori stizu redom
-# 2, 3, 1 zbog razlicitog trajanja obrade.
-# gather() vraca rezultate redoslijedom kojim su
-# korutine proslijedene, odnosno 1, 2, 3.
+# Odgovori stizu redom 2, 3, 1 zbog trajanja obrade.
+# gather() vraca rezultate redom 1, 2, 3.

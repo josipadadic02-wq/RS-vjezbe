@@ -45,8 +45,3 @@ async def main():
 
 asyncio.run(main())
 
-# Uz ogranicenje od 3 zahtjeva potrebno je 3 sekunde.
-# Uz ogranicenje od 4 zahtjeva potrebne su 2 sekunde.
-# Trajanje procjenjujemo dijeljenjem broja zahtjeva
-# s ogranicenjem, zaokruzivanjem na veci cijeli broj
-# i mnozenjem s trajanjem jedne obrade.
